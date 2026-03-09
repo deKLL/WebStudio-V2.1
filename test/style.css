@@ -1,0 +1,19 @@
+.logo-text{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10pt;
+    img{
+        width: 15%;
+    }
+}
+header{
+    border-bottom: #1a1a1a 1px solid;
+}
+* {
+    background-color: white;
+}
+
+footer{
+    border-top: #1a1a1a 1px solid;
+}
